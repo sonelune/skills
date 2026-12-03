@@ -7,7 +7,7 @@ Turn your text into narrated audio, check the cost before generating, and manage
 From your project directory, run:
 
 ```sh
-npx skills add gangbo/sonelune-audio
+npx skills add sonelune/skills
 ```
 
 Choose your assistant when prompted. Create a [personal API key](https://sonelune.com/settings/api-keys), set it as `SONELUNE_API_KEY` in the environment where your assistant runs, then start a new session.
