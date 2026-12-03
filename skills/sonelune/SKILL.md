@@ -1,5 +1,5 @@
 ---
-name: sonelune-audio
+name: sonelune
 description: Check Sonelune credits, estimate the cost of a batch, generate narrated audio, retrieve word-level captions, find library items and manage the listening queue.
 ---
 

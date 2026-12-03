@@ -1,4 +1,4 @@
-# Sonelune Audio
+# Sonelune
 
 Turn your text into narrated audio, check the cost before generating, and manage your Sonelune listening queue from a compatible AI assistant.
 
